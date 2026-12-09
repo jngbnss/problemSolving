@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
-int a,b,ret;
+long long a,b,ret;
 
 int main(){
 	ios_base::sync_with_stdio(0);
